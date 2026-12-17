@@ -19,4 +19,4 @@ Proiectarea interfeței grafice și a arhitecturii aplicației „Rezervarea pac
 
 Pentru o prezentare mai detaliată a aplicației, consultați documentul de specificații tehnice, care include descrierea proiectului, cerințele funcționale și nefuncționale, precum și capturi de ecran ale interfeței și funcționalităților aplicației.
 
-**Document:** [SRS_Rezervarea_pachetelor_turistice.docx](./SRS_Rezervarea_pachetelor_turistice.docx)
+**Document:** [docs](./SRS_Rezervarea_pachetelor_turistice.docx)

@@ -1,0 +1,10 @@
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
